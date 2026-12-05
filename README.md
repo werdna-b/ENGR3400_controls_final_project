@@ -11,3 +11,4 @@ for the arduino code
 for the vision system code (and maybe the control algrithm)
 
 # Contributing
+Please no rebasing
