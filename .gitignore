@@ -1,2 +1,4 @@
 pc/.venv/
 .venv/
+pc/__pycache__/
+__pycache__/

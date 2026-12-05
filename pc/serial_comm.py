@@ -14,10 +14,11 @@ def main():
     with serial.Serial(port='/dev/ttyACM0', baudrate=9600, timeout=1) as ser:
         time.sleep(2)  # Wait for device reset (common with Arduinos)
 
-        ser.write(b'56\n')
-
-        response = ser.readline().decode('utf-8').strip()
-    print(f"Received: {response}")
+        while(True):
+            ser.write(b'56\n')
+            response = ser.readline().decode('utf-8').strip()
+            print(f"Received: {response}")
+            time.sleep(2)
 
 
 def move_to_angle():
