@@ -19,6 +19,9 @@ void setup() {
 
 void loop() {
   if (Serial.available() > 0) {
+    
+    digitalWrite(5, HIGH);
+    
     float targetRPM = Serial.parseFloat();
 
     while (Serial.available() > 0) {
@@ -30,6 +33,8 @@ void loop() {
     stepsPerSec = constrain(stepsPerSec, -4000, 4000);
 
     stepper.setSpeed(stepsPerSec);
+
+    digitalWrite(5, LOW);
 
     Serial.print("RPM: ");
     Serial.print(targetRPM);
