@@ -14,7 +14,7 @@ TODOs
 
 - [x] offload floating point math into python
 
-- [ ] call from external python file
+- [x] call from external python file
 
 - [ ] intelligent motion: set a maximum acceleration, doing that
 calculation in python, not on the microcontroller (maybe this needs done in the main control algorithm)
