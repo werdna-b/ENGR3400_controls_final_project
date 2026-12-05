@@ -1,0 +1,7 @@
+Stepper Motor: 14hs13-0804s
+Datasheet: https://www.omc-stepperonline.com/download/14HS13-0804S.pdf
+
+Motor Driver: DM422C and DM320T
+
+https://www.omc-stepperonline.com/download/DM320T.pdf
+DM422C Datasheet: https://www.leadshine.com/upfiles/downloads/1c300d2471c51fa745615c69d826bd2a_1660188310770.pdf
