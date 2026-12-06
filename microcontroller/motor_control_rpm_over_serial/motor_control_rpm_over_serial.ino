@@ -20,13 +20,17 @@ void setup() {
 void loop() {
   if (Serial.available() > 0) {
     
-    digitalWrite(5, HIGH);
+    
     
     float targetRPM = Serial.parseFloat();
+
+    digitalWrite(5, HIGH);
 
     while (Serial.available() > 0) {
       Serial.read();
     }
+
+    
 
     float stepsPerSec = targetRPM * stepsPerRev / 60.0;
 
