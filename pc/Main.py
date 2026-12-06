@@ -2,12 +2,17 @@ import torch
 import cv2
 from ultralytics import YOLO
 
+"""placeholder - see serial.py"""
+# from .serial import *
+
 source = 0
 device = "cuda" if torch.cuda.is_available() else "cpu"
 
 # Load a pretrained Nano model (fastest, lightest version)
 model = YOLO("yolo26n.pt").to(device)
-print(f"Running inference on {device}: {torch.cuda.get_device_name(0) if device == 'cuda' else 'CPU'}")
+print(
+    f"Running inference on {device}: {torch.cuda.get_device_name(0) if device == 'cuda' else 'CPU'}"
+)
 
 capture = cv2.VideoCapture(source, cv2.CAP_DSHOW)
 capture.set(cv2.CAP_PROP_FRAME_WIDTH, 1920)
@@ -45,4 +50,4 @@ finally:
     capture.release()
     cv2.destroyAllWindows()
 
-#C:\ControlsLabVenv\Scripts\python.exe main.p
+# C:\ControlsLabVenv\Scripts\python.exe main.p
